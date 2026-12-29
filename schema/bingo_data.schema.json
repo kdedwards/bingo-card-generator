@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "bingo_data.schema.json",
+  "title": "Bingo Card Data File",
+  "description": "Items used to fill bingo card squares. Selection is weighted by rarity.",
+  "type": "object",
+  "required": ["version", "items"],
+  "additionalProperties": false,
+  "properties": {
+    "version": { "const": 1, "description": "Format version. Must be 1." },
+    "name": { "type": "string", "description": "Human-readable theme name (informational only)." },
+    "description": { "type": "string", "description": "Notes about the theme/audience (informational only)." },
+    "items": {
+      "type": "array",
+      "minItems": 3,
+      "description": "Square contents. Need at least N*N-1 items for odd N (N*N for even N). Text must be unique (case-insensitive).",
+      "items": {
+        "type": "object",
+        "required": ["text"],
+        "additionalProperties": false,
+        "properties": {
+          "text": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60,
+            "description": "Word or phrase shown in the square. Keep under ~40 chars for readability."
+          },
+          "rarity": {
+            "enum": ["common", "uncommon", "rare", "legendary"],
+            "default": "common",
+            "description": "Relative frequency: common=10, uncommon=5, rare=2, legendary=1 (weights)."
+          }
+        }
+      }
+    }
+  }
+}
