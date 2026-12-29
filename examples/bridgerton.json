@@ -4,7 +4,7 @@
   "description": "Moments, tropes, and lines to watch for while viewing Netflix's Bridgerton.",
   "items": [
     {
-      "text": "Bridgerton family boding",
+      "text": "Bridgerton family bonding",
       "rarity": "common"
     },
     {
@@ -44,7 +44,7 @@
       "rarity": "common"
     },
     {
-      "text": "Lady Brigerton's wisdom",
+      "text": "Lady Bridgerton's wisdom",
       "rarity": "common"
     },
     {
@@ -68,11 +68,11 @@
       "rarity": "common"
     },
     {
-      "text": "Pop song as string quartet",
+      "text": "Orchestral pop cover",
       "rarity": "common"
     },
     {
-      "text": "Promendade",
+      "text": "Promenade",
       "rarity": "common"
     },
     {
@@ -160,6 +160,10 @@
       "rarity": "uncommon"
     },
     {
+      "text": "Sex scene",
+      "rarity": "uncommon"
+    },
+    {
       "text": "Staircase entrance",
       "rarity": "uncommon"
     },
@@ -204,23 +208,19 @@
       "rarity": "rare"
     },
     {
+      "text": "Queen laughs out loud",
+      "rarity": "rare"
+    },
+    {
       "text": "Queen's dogs on screen",
       "rarity": "rare"
     },
     {
-      "text": "Sex scene",
-      "rarity": "rare"
-    },
-    {
-      "text": "Spoon licking",
-      "rarity": "rare"
-    },
-    {
-      "text": "Queen laughs out loud",
+      "text": "Ruined reputation",
       "rarity": "legendary"
     },
     {
-      "text": "Ruined reputation",
+      "text": "Spoon licking",
       "rarity": "legendary"
     },
     {
