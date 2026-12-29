@@ -1,0 +1,211 @@
+{
+  "version": 1,
+  "name": "Bridgerton Bingo",
+  "description": "Moments, tropes, and lines to watch for while viewing Netflix's Bridgerton.",
+  "items": [
+    {
+      "text": "Lady Whistledown narrates",
+      "rarity": "common"
+    },
+    {
+      "text": "Lavish ball",
+      "rarity": "common"
+    },
+    {
+      "text": "Smoldering glance",
+      "rarity": "common"
+    },
+    {
+      "text": "Pop song as string quartet",
+      "rarity": "common"
+    },
+    {
+      "text": "Gloved hand touch",
+      "rarity": "common"
+    },
+    {
+      "text": "Queen Charlotte's wig",
+      "rarity": "common"
+    },
+    {
+      "text": "Lady Danbury's cane",
+      "rarity": "common"
+    },
+    {
+      "text": "Lady Danbury's wisdom",
+      "rarity": "common"
+    },
+    {
+      "text": "Gossip pamphlet read aloud",
+      "rarity": "common"
+    },
+    {
+      "text": "Someone says 'scandal'",
+      "rarity": "common"
+    },
+    {
+      "text": "Mama matchmaking",
+      "rarity": "common"
+    },
+    {
+      "text": "Featherington fashion fail",
+      "rarity": "common"
+    },
+    {
+      "text": "Dramatic curtsy",
+      "rarity": "common"
+    },
+    {
+      "text": "Tea is served",
+      "rarity": "common"
+    },
+    {
+      "text": "Brothers bickering",
+      "rarity": "common"
+    },
+    {
+      "text": "Eloise reacts",
+      "rarity": "common"
+    },
+    {
+      "text": "Carriage ride",
+      "rarity": "common"
+    },
+    {
+      "text": "Dance card mentioned",
+      "rarity": "common"
+    },
+    {
+      "text": "Promendade",
+      "rarity": "common"
+    },
+    {
+      "text": "Someone storms out",
+      "rarity": "common"
+    },
+    {
+      "text": "Secret letter",
+      "rarity": "uncommon"
+    },
+    {
+      "text": "Rain-soaked confession",
+      "rarity": "uncommon"
+    },
+    {
+      "text": "Garden rendezvous",
+      "rarity": "uncommon"
+    },
+    {
+      "text": "Queen names her pick",
+      "rarity": "uncommon"
+    },
+    {
+      "text": "Chaperone looks away",
+      "rarity": "uncommon"
+    },
+    {
+      "text": "Jealous glance",
+      "rarity": "uncommon"
+    },
+    {
+      "text": "Feathers in hair/on outfit",
+      "rarity": "uncommon"
+    },
+    {
+      "text": "Mirror scene",
+      "rarity": "uncommon"
+    },
+    {
+      "text": "Competitive game",
+      "rarity": "uncommon"
+    },
+    {
+      "text": "Horse riding in Hyde Park",
+      "rarity": "uncommon"
+    },
+    {
+      "text": "Fan fluttering",
+      "rarity": "uncommon"
+    },
+    {
+      "text": "Rival suitor appears",
+      "rarity": "uncommon"
+    },
+    {
+      "text": "Unchaperoned lady",
+      "rarity": "uncommon"
+    },
+    {
+      "text": "Staircase entrance",
+      "rarity": "uncommon"
+    },
+    {
+      "text": "Visits the Modiste",
+      "rarity": "uncommon"
+    },
+    {
+      "text": "Boxing / fencing scene",
+      "rarity": "uncommon"
+    },
+    {
+      "text": "Lady Danbury's sly smile",
+      "rarity": "uncommon"
+    },
+    {
+      "text": "Ton gasps in unison",
+      "rarity": "uncommon"
+    },
+    {
+      "text": "Brooding by a window",
+      "rarity": "uncommon"
+    },
+    {
+      "text": "Almost-kiss interrupted",
+      "rarity": "rare"
+    },
+    {
+      "text": "Sex scene",
+      "rarity": "rare"
+    },
+    {
+      "text": "Duel at dawn",
+      "rarity": "rare"
+    },
+    {
+      "text": "Bee appears",
+      "rarity": "rare"
+    },
+    {
+      "text": "Spoon licking",
+      "rarity": "rare"
+    },
+    {
+      "text": "Marriage proposal",
+      "rarity": "rare"
+    },
+    {
+      "text": "Queen's dogs on screen",
+      "rarity": "rare"
+    },
+    {
+      "text": "Fake courtship plan",
+      "rarity": "rare"
+    },
+    {
+      "text": "Masquerade ball",
+      "rarity": "rare"
+    },
+    {
+      "text": "Ruined reputation",
+      "rarity": "legendary"
+    },
+    {
+      "text": "Wedding ceremony",
+      "rarity": "legendary"
+    },
+    {
+      "text": "Queen laughs out loud",
+      "rarity": "legendary"
+    }
+  ]
+}
